@@ -1,0 +1,14 @@
+README.md
+  h_fb0c6fe8414d81 12-14,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "898af5eb68c6da7c5d663b6de602e600947743d0",
+  "prompts": {},
+  "humans": {
+    "h_fb0c6fe8414d81": {
+      "author": "septianwidar <septian@hypefast.id>"
+    }
+  }
+}
