@@ -1,0 +1,19 @@
+README.md
+  s_338bbcb419536f::t_d7e85330c6786c 13,15-17,19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "54067838ba8b6d9dfa4bc1e6a0016a603068e0b2",
+  "prompts": {},
+  "sessions": {
+    "s_338bbcb419536f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e66e9fef-b656-4f04-b25b-0d8ac430b0ea",
+        "model": "unknown"
+      },
+      "human_author": "septianwidar <septian@hypefast.id>"
+    }
+  }
+}
