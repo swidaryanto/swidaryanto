@@ -1,7 +1,8 @@
-インドネシアを拠点に活動するシニアプロダクトデザイナーです。デザインしたアプリは自分で開発しています。
+I'm a senior product designer based in Indonesia.<br>
+デザインしたアプリは自分で開発しています。
 
-現在は、macOSアプリ「[Brim](https://lab.widaryanto.com/brim/)」を開発しています。Macのノッチから、AIの残り利用枠の確認、音楽の再生・一時停止、タスク管理ができます。[コードを見る](https://github.com/swidaryanto/Brim)
+I'm building [Brim](https://lab.widaryanto.com/brim/), a macOS app that lets you check your AI usage limits, control music, and manage tasks from your Mac's notch. [View the code](https://github.com/swidaryanto/Brim)
 
-プロダクトデザイナー、デザインエンジニアの求人に興味があります。
+I'm open to product design and design engineering roles.
 
 [Portfolio](https://widaryanto.com) · [Lab](https://lab.widaryanto.com) · [X](https://x.com/mseptianw)
